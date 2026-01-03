@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Semantic, Media and Canvas Example</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f7fa;
+            color: #222;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        header, nav, section, article, aside, footer {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        }
+        h1, h2, h3 {
+            color: #1a237e;
+        }
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #1a237e;
+            font-weight: bold;
+        }
+        canvas {
+            border: 1px solid #333;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTML5 Semantic Tags, Media and Canvas</h1>
+    <p>
+        This page demonstrates the practical usage of HTML5 semantic tags,
+        multimedia elements, and the canvas element, following industry and
+        academic best practices.
+    </p>
+</header>
+
+<nav>
+    <a href="#semantic">Semantic Tags</a>
+    <a href="#media">Audio & Video</a>
+    <a href="#canvas">Canvas</a>
+</nav>
+
+<section id="semantic">
+    <h2>1. Semantic Tags Usage</h2>
+
+    <article>
+        <h3>Article Section</h3>
+        <p>
+            This content is placed inside an <code>&lt;article&gt;</code> tag
+            because it is independent and can be reused or distributed
+            separately from the rest of the page.
+        </p>
+    </article>
+
+    <aside>
+        <h3>Aside Content</h3>
+        <p>
+            This information is related to the main article but not part of its
+            core content. Therefore, it is placed inside an
+            <code>&lt;aside&gt;</code> element.
+        </p>
+    </aside>
+</section>
+
+<section id="media">
+    <h2>2. HTML5 Audio and Video Usage</h2>
+
+    <h3>Audio Example</h3>
+    <p>
+        The audio player below uses the HTML5 <code>&lt;audio&gt;</code> element
+        with built-in controls. This eliminates the need for external plugins.
+    </p>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h3>Video Example</h3>
+    <p>
+        The video player below demonstrates the use of the HTML5
+        <code>&lt;video&gt;</code> element with playback controls.
+    </p>
+    <video controls width="400">
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+<section id="canvas">
+    <h2>3. Canvas Usage</h2>
+
+    <p>
+        The canvas below represents a drawing area defined using the
+        <code>&lt;canvas&gt;</code> element. It is commonly used for graphics,
+        charts, and visual representations.
+    </p>
+
+    <canvas id="myCanvas" width="300" height="150"></canvas>
+
+    <p>
+        In real-world applications, the canvas drawing logic is handled using
+        scripting. The example above focuses on demonstrating the HTML structure
+        and purpose of the canvas element.
+    </p>
+</section>
+
+<footer>
+    <p>
+        HTML5 Demonstration Page – Semantic Tags, Media, and Canvas
+    </p>
+</footer>
+
+</body>
+</html>
